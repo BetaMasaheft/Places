@@ -54,7 +54,9 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI
                <placeName xml:lang="gez" xml:id="n2">ሓዳሻ፡</placeName>
                <placeName xml:lang="gez" corresp="#n2" type="normalized">Ḥādāšā</placeName>
                
-               
+               <location>
+                  <region ref="LOC1713Bagemd"></region>
+               </location>
                
                
                <state type="existence" ref="Paks2"/>
@@ -63,7 +65,7 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI
                
             </place>
             <listRelation>
-               <relation name="gn:locatedIn" active="LOC6953Zara" passive="LOC1713Bagemd"/>
+               <relation name="gn:locatedIn" active="LOC3718Hadasa" passive="LOC1713Bagemd"/>
                
             </listRelation>
             
