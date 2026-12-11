@@ -4,7 +4,7 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI
    <teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
          <titleStmt>
-            <title>Ǝnda Ǝč̣č̣age Kidāna Mǝḥrat</title>
+            <title>ʾƎndā ʾƎč̣č̣age Kidāna Mǝḥrat</title>
             <author/>
             <editor role="generalEditor" key="AB"/>
             <funder>Akademie der Wissenschaften in Hamburg</funder>
@@ -35,7 +35,10 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI
          </xi:include>
       </encodingDesc>
       <profileDesc>
-         <langUsage><language ident="en">English</language></langUsage>
+         <langUsage>
+            <language ident="en">English</language>
+            <language ident="gez">Gǝʿǝz</language>
+         </langUsage>
       </profileDesc>
       <revisionDesc>
          <change who="PL" when="2016-04-27">harmonized typology based on Eugenia indication in Issue 48.</change>
@@ -43,13 +46,20 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI
                                                   google spreadsheet </change>
          <change who="ES" when="2016-02-09">CREATED: place</change>
          <change who="MGO" when="2019-01-22">updated transcription during Paris Workshop</change>
+         <change who="DN" when="2026-12-10">revision</change>
       </revisionDesc>
    </teiHeader>
    <text xml:base="https://betamasaheft.eu/">
       <body>
          <listPlace>
-            <place type="church">
-               <placeName xml:id="n1">Ǝnda Ǝč̣č̣age Kidāna Mǝḥrat</placeName>
+            <place type="monastery">
+               <placeName xml:lang="gez" xml:id="n1">እንዳ፡ እጨጌ፡ ኪዳነ፡ ምሕረት፡</placeName>
+               <placeName xml:lang="gez" corresp="#n1" type="normalized">ʾƎndā ʾƎč̣č̣age Kidāna Mǝḥrat</placeName>
+               <region notAfter="1991" ref="LOC6569Tegray" type="province"/>
+               <region notBefore="1991" type="RegionalState" ref="LOC5932Tegray">The regional State of Tǝgrāy</region>
+               <region type="zone" ref="LOC6654CentralTegray"/>
+               <settlement ref="LOC5278Qwalla" type="warada" notBefore="2020-01-01">waradā Qʷalʿā Tamben</settlement>
+              <country ref="LOC3010Ethiop"/>
             </place>
          </listPlace>
       </body>
