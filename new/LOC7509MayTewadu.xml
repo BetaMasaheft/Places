@@ -39,7 +39,7 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
         </profileDesc>
         <revisionDesc>
             <change who="CH" when="2026-12-16">Created record</change>
-            <change who="CH" when="2026-12-16">Expanded record</change>
+            <change who="CH" when="2026-12-16">Expanded record being reviewed by Magdalena Krzyżanowska, Eugenia Sokolinski and Elizaveta Shvarts</change>
         </revisionDesc>
     </teiHeader>
     <text>

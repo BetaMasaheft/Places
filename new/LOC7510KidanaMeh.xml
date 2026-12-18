@@ -39,7 +39,7 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
         </profileDesc>
         <revisionDesc>
             <change who="CH" when="2026-12-16">Created record</change>
-            <change who="CH" when="2026-12-16">Expanded record</change>
+            <change who="CH" when="2026-12-16">Expanded record being reviewed by Magdalena Krzyżanowska, Eugenia Sokolinski and Elizaveta Shvarts</change>
         </revisionDesc>
     </teiHeader>
     <text>
@@ -48,7 +48,7 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
                 <place type="church">
                     <placeName xml:id="n1" xml:lang="gez">ኪዳነ፡ ምሕረት፡</placeName>
                     <placeName corresp="#n1" xml:lang="gez" type="normalized">Kidāna Mǝḥrat</placeName>
-                    <settlement cert="low" ref="LOC7509MayTewadu">Indicated to be situated in ‘Māy Taboru’, which is possibly <placeName ref="LOC7509MayTewadu"/> in Tǝgrāy.</settlement>
+                    <settlement cert="low" ref="LOC7509MayTewadu">Indicated to be situated in ‘Māy Taworu’, which is possibly <placeName ref="LOC7509MayTewadu"/> in Tǝgrāy.</settlement>
                 </place>
             </listPlace>
         </body>
