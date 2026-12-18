@@ -48,7 +48,8 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
                 <place type="church">
                     <placeName xml:id="n1" xml:lang="gez">ኪዳነ፡ ምሕረት፡</placeName>
                     <placeName corresp="#n1" xml:lang="gez" type="normalized">Kidāna Mǝḥrat</placeName>
-                    <settlement cert="low" ref="LOC7509MayTewadu">Indicated to be situated in ‘Māy Taworu’, which is possibly <placeName ref="LOC7509MayTewadu"/> in Tǝgrāy.</settlement>
+                    <settlement cert="low" ref="LOC7509MayTewadu">Indicated to be situated in ‘Māy Taworu’ in <ref type="mss" corresp="ANLcr108#e5"></ref>, 
+                        which is possibly <placeName ref="LOC7509MayTewadu"/> in Tǝgrāy.</settlement>
                 </place>
             </listPlace>
         </body>
