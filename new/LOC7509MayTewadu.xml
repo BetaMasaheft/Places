@@ -34,20 +34,29 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
             </abstract>
             <langUsage>
                 <language ident="en">English</language>
-                <language ident="gez">Gǝʿǝz</language>
+                <language ident="ti">Tigrinya</language>
             </langUsage>
         </profileDesc>
         <revisionDesc>
-            <change who="CH" when="2026-12-16">Created stub</change>
+            <change who="CH" when="2026-12-16">Created record</change>
+            <change who="CH" when="2026-12-16">Expanded record being reviewed by Magdalena Krzyżanowska, Eugenia Sokolinski and Elizaveta Shvarts</change>
         </revisionDesc>
     </teiHeader>
     <text>
         <body>
             <listPlace>
                 <place type="settlement">
-                    <placeName>Māy Tǝwāru</placeName>
+                    <placeName xml:id="n1" xml:lang="ti">ማይ፡ ትዋሩ፡</placeName>
+                    <placeName corresp="#n1" xml:lang="ti" type="normalized">Māy Tǝwāru</placeName>
+                    <placeName xml:id="n2" xml:lang="ti">ማይ፡ ተዋሩ፡</placeName>
+                    <placeName corresp="#n2" xml:lang="ti" type="normalized">Māy Tawāru</placeName>
+                    <placeName xml:id="n3" xml:lang="ti">ማይ፡ ተዎሩ፡</placeName>
+                    <placeName corresp="#n3" xml:lang="ti" type="normalized">Māy Taworu</placeName>
+                    <country ref="LOC3010Ethiop"/>
+                    <region notBefore="1991" type="RegionalState" ref="LOC5932Tegray"/>
+                    <region type="province" ref="LOC5685Sera">Ṣǝrāʿ</region>
                 </place>
-            </listPlace><!---->
+            </listPlace>
         </body>
     </text>
 </TEI>
